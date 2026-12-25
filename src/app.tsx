@@ -51,7 +51,7 @@ export function App() {
   );
 }
 
-function Header({ page }: { readonly page: PageContent }) {
+export function Header({ page }: { readonly page: PageContent }) {
   return (
     <header className="site-header">
       <a aria-label={page.header.homeLabel} className="brand" href="/">
@@ -122,7 +122,7 @@ function DownloadButton({ label }: { readonly label: string }) {
   );
 }
 
-function Features({ page }: { readonly page: PageContent }) {
+export function Features({ page }: { readonly page: PageContent }) {
   return (
     <section aria-labelledby="features-title" className="feature-section">
       <h2 id="features-title">{page.featuresTitle}</h2>
@@ -141,7 +141,7 @@ function Features({ page }: { readonly page: PageContent }) {
   );
 }
 
-function Pricing({ page }: { readonly page: PageContent }) {
+export function Pricing({ page }: { readonly page: PageContent }) {
   return (
     <section
       aria-labelledby="pricing-title"
