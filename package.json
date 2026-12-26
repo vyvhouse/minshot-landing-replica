@@ -7,6 +7,8 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
     "visual:qa": "node scripts/strict-visual-qa.mjs",
     "typecheck": "tsc -b --pretty false",
     "lint": "ultracite check",
@@ -19,6 +21,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.16",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/react-vite": "^11.1.0",
     "@types/node": "^24.0.0",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
@@ -28,6 +33,7 @@
     "pngjs": "^7.0.0",
     "react-grab": "latest",
     "react-scan": "latest",
+    "storybook": "^11.1.0",
     "typescript": "^5.8.3",
     "ultracite": "7.8.3",
     "vite": "^7.0.0"
